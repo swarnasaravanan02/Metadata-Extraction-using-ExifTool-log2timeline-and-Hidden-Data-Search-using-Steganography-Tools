@@ -1,4 +1,7 @@
 # Metadata-Extraction-using-ExifTool-log2timeline-and-Hidden-Data-Search-using-Steganography-Tools
+## NAME: SWARNA PRIYA S
+## REG.NO: 21225040447
+## DATE: 02.12.2026
 ## AIM:
 To extract metadata, perform timeline analysis, and search for hidden data using forensic tools like ExifTool, log2timeline, and steganography detection tools.
 ## REQUIREMENTS
@@ -89,6 +92,14 @@ binwalk suspicious.jpg
 ```bash
 binwalk /home/kali/Downloads/wallpaper.jpg
 ```
+## OUTPUT:
+
+<img width="947" height="320" alt="Screenshot 2026-12-02 110938" src="https://github.com/user-attachments/assets/e93f6bf9-104c-467d-a25c-3be210f50a55" />
+<img width="367" height="193" alt="Screenshot 2026-12-02 161101" src="https://github.com/user-attachments/assets/283ce85c-4559-48ac-bff3-0d508ab96150" />
+<img width="950" height="1101" alt="Screenshot 2026-12-02 161656" src="https://github.com/user-attachments/assets/f9a88331-d2bc-43a3-96f3-608ab0f19ab9" />
+<img width="957" height="1133" alt="Screenshot 2026-12-02 161717" src="https://github.com/user-attachments/assets/836369dd-35f0-4ca3-8c96-49843dacc77a" />
+<img width="951" height="1121" alt="Screenshot 2026-12-02 161733" src="https://github.com/user-attachments/assets/65e4ed50-7c4f-46cc-908f-2157e8eddd4a" />
+<img width="961" height="1187" alt="Screenshot 2026-12-02 161748" src="https://github.com/user-attachments/assets/5ddfa07a-6dd8-4784-aa7c-e042e14516d0" />
 
 
 ## RESULT:
